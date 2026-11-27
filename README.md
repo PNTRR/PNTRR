@@ -1,38 +1,43 @@
-### Hi there, I'm Michael 👋
+# Michael Wilder
 
-🚀 **Physician by male nurse, Game Designer & Full-stack Developer by heart.**
+Python Developer (in progress)
 
-I love building products that are useful to at least one person (including myself). Whether it's code, a soldering iron, or a sewing machine — if it helps create something new, I'm in.
+Currently focused on intensive Python study.
 
 ---
 
-#### 👨‍💻 What I'm up to
-- 🔭 Working on: **[BananaHOST](https://github.com/PNTRR)** — a game server hosting service (HTTP, SQL, and infrastructure).
-- 🌱 Building: **[TIMPL](https://github.com/PNTRR)** — a platform to help local teams find each other for joint startups.
-- 📚 Learning: Deep diving into **C++/C** and polishing my **C#** skills.
+## Stack
 
-#### 🛠️ Tech Stack
-**Main:**  
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+**Languages:** Python, C#, Lua
 
-**Learning & Tools:**  
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Tools:** Git, JSON, PC hardware assembly and diagnostics
 
-#### 🎲 A bit about me
-- 💭 **Dreamer & Persistent**: If I have an idea, I'll see it through.
-- 🛠️ **DIY Enthusiast**: I create board games, sew costumes, and solder electronics. Making stuff with my hands keeps me sane.
-- 🎮 **Gamer**: Obviously. It's not just a hobby; it's part of the job description.
+---
 
-#### 🌍 My Goal
-To launch a successful startup and eventually obtain an **EB-2 NIW visa** to move to the place my heart calls home.
+## Projects
 
-#### 📫 Let's connect!
-- Telegram: [@PNTRR4464](https://t.me/PNTRR4464)
-- Discord: `panterra4464`
-- VK: [michaelwilder](https://vk.com/michaelwilder)
+### JsonHelper
+
+C# script for fast and convenient work with JSON files. A lightweight helper for reading, writing, and manipulating JSON with minimal boilerplate.
+
+### Mycelium System
+
+Long-term architecture project aimed at building a unified control "brain" for orchestrating a large number of loot-farmer bots in online games. Currently on hold, not abandoned.
+
+---
+
+## Interests
+
+Games. PC hardware — building, maintenance, diagnostics. Hands-on and creative work.
+
+---
+
+## Contact
+
+Telegram: @PNTRR4464
+
+Discord: panterra4464
+
+---
+
+*Still compiling.*
